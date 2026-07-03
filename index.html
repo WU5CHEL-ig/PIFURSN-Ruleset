@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ruleset</title>
+<style>
+html, body {margin:0;padding:0;min-height:100vh;background:#2b2b2b;font-family:Arial,sans-serif;color:#ddd;overflow-x:hidden;}
+body{display:flex;justify-content:center;position:relative;}
+.container{max-width:900px;padding:40px;position:relative;z-index:1;}
+h2{color:#fff;font-weight:700;text-decoration:underline;margin-top:40px;}
+ol{list-style:none;padding-left:0;line-height:1.6;}
+li{position:relative;padding-left:1.6em;}
+li::before{content:"●";color:#fff;font-weight:900;position:absolute;left:0;}
+.startphase li{color:#b8f5b8}.pokemon li{color:#f5f5b0}.kampf li{color:#f5c28b}.items li{color:#b8d8f5}.neustart li{color:#f5b8b8}
+pre{white-space:pre-wrap;color:#ddd;background:#1f1f1f;padding:15px;border-radius:8px;}
+body::before,body::after{content:"";position:fixed;top:0;bottom:0;width:120px;background:#303030;z-index:0;}
+body::before{left:0}body::after{right:0}
+</style>
+</head>
+<body><div class="container">
+<h1 style="color:#d8b8f5;font-weight:800;text-align:center;margin-bottom:20px;">PIFURSaN Ruleset</h1>
+
+<h2>Starting Phase</h2>
+<ol class="startphase">
+<li>None of the following rules apply until the first Poké Balls have been obtained.</li>
+<li>Both players must stream their gameplay live on Discord.</li>
+<li>Both players are not required to have identical teams.</li>
+<li>The starter Pokémon does not have to appear in the same selection slot for both players.</li>
+<li>The starter Pokémon MUST be nicknamed <b>[G.O.A.T]</b> exactly as written.</li>
+<li>The built-in Speed-Up feature may be used at any time.</li>
+<li>Both players' progress must be tracked simultaneously using the Tracker <a href="https://fusion.nuzlocke.io" target="_blank" style="color:#fff;text-decoration:none;font-weight:900;margin-left:8px;">🔗</a></li>
+<li>Set Speed-Up Type to Toggle, Speed-Up Speed to 4, and Level Cap to ON.</li>
+</ol>
+
+<h2>Pokémon</h2>
+<ol class="pokemon">
+<li>Each Route, Area, or Town allows only ONE encounter, which must be the first Pokémon encountered.</li>
+<li>All caught Pokémon must have the same nickname for both players.</li>
+<li>The player who reaches the encounter first chooses the nickname.</li>
+<li>Both players must wait for each other before every new encounter and every Gym Leader battle.</li>
+<li>If an encounter is defeated or flees, no additional encounter is allowed on that Route.</li>
+<li>If the encountered Pokémon, including either half of a Fusion, has already been obtained, both players must reroll the encounter.</li>
+<li>Static or Gift Pokémon may replace the Route encounter at each player's discretion.</li>
+<li>Shiny Pokémon are exempt from the Nuzlocke encounter limit.</li>
+<li>Fused Pokémon count as a single Pokémon.</li>
+<li>Legendary Fusions also count as a single encounter.</li>
+<li>If a Fusion is separated, both players must do so simultaneously.</li>
+<li>After separating a Fusion, both the Head and Body Pokémon must have identical nicknames for both players.</li>
+<li>If one player fails to encounter a fused Pokémon, the encounter is lost for both players.</li>
+<li>If one player redeems a Wonder Trade Ticket, both players must use one on the corresponding Pokémon.</li>
+</ol>
+
+<h2>Battles</h2>
+<ol class="kampf">
+<li>If a Pokémon faints, it is permanently dead for both players.</li>
+<li>Fainted Pokémon must be placed in the "Heaven/Hell" PC Box.</li>
+<li>If every Pokémon in a player's party faints, the run is lost for both players.</li>
+<li>The "Run" option may be used during Trainer Battles.</li>
+</ol>
+
+<h2>Items</h2>
+<ol class="items">
+<li>Upon arriving in each Town or City, refresh the randomized items at the Help Man in the Pokémon Center.</li>
+<li>If a player cannot afford more Poké Balls, they may continue refreshing the Help Man's randomized items until they can.</li>
+<li>Any newly obtained cosmetic item must be equipped immediately.</li>
+</ol>
+
+<h2>Restart</h2>
+<ol class="neustart">
+<li>If either player disconnects, their stream ends, or the game crashes, both players must restart from their most recent save point.</li>
+<li>Abusing this rule results in a complete restart of the run.</li>
+</ol>
+
+<details>
+<summary style="color:#f5b8b8;font-weight:700;cursor:pointer;text-decoration:underline;">The following game settings are mandatory after restarting:</summary>
+<pre>Game Mode:
+New Game+ ✔
+Randomized Mode ✔
+
+Randomized Pokémon:
+Type: Area
+Custom Sprites Only: ON
+Allow Legendaries: ON
+Starters: First Stage
+Static Encounters: ON
+Gift Pokémon: ON
+Fuse Everything: ON
+
+NPC Trainers:
+Custom Sprites Only: ON
+
+Gym Trainers:
+Custom Sprites Only: ON
+Gym Types: ON
+Randomize Each Battle: OFF
+
+Items:
+Found Items: ON
+Found TMs: ON
+Given Items: ON
+Given TMs: ON
+Shop Items: ON
+Trainer Held Items: ON
+
+Randomness Degree:
+Trainer Pokémon: Custom (350)
+Wild Pokémon: Custom (350)
+
+Difficulty: Normal</pre>
+</details>
+</div></body></html>
